@@ -1,6 +1,6 @@
 # ê°Å¸âÅ  CC Dashboard ê¢â¬â paneles en vivo en Claude
 
-[![CC Dashboard](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![CC Dashboard](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccdashboard/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ CC Dashboard es un kit en espaêÂ±ol para usar los Dashboards de Claude, pan
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ccdashboard/
 
 > Nota: los archivos de prompts (`prompts/*.md`) y el `PLANO.md` estêÂ¡n en portuguêÂ©s.
 

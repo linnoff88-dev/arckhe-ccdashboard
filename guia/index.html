@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CC Dashboard ê¢â¬â painêÂ©is ao vivo no Claude</title>
 <meta name="description" content="Kit em portuguêÂªs para usar os Dashboards do Claude: painêÂ©is do negêÂ³cio e observabilidade do Claude Code, com prompts prontos e plano por fases.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ccdashboard/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ccdashboard/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ccdashboard/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -120,7 +121,7 @@
     <a class="sec" href="#roadmap">Plano</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/ccdashboard" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ccdashboard" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,10 +134,10 @@
       <p class="lead">Um kit de prompts e um plano por fases para montar painêÂ©is que se atualizam sozinhos: um para o seu negêÂ³cio, outro para enxergar o que o seu Claude Code faz, quanto falha e quanto custaria.</p>
       <div class="cta">
         <a class="btn" href="#guia">ComeêÂ§ar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/ccdashboard" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-ccdashboard" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner Painel ao Vivo: Dashboards do Claude para o seu negêÂ³cio e para o seu Claude Code"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner Painel ao Vivo: Dashboards do Claude para o seu negêÂ³cio e para o seu Claude Code"></figure>
   </div>
 </header>
 
@@ -149,7 +150,7 @@
   <span class="chip">O que êÂ©</span>
   <h2>Painel que guarda a <span class="amb">pergunta</span>, nêÂ£o sêÂ³ a resposta</h2>
   <p class="sub">Um painel antigo era uma foto tirada uma vez. O Dashboard do Claude guarda as consultas e roda de novo nos seus dados toda vez que êÂ© aberto.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Conectores, perguntas, conferêÂªncia, Supabase, telemetria e agenda" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Conectores, perguntas, conferêÂªncia, Supabase, telemetria e agenda" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸âÂ¼ Painel do negêÂ³cio</h3><p>Onde estêÂ¡ o dinheiro, o que estêÂ¡ atrasado, onde vocêÂª perde receita. ComeêÂ§a com um app e cresce para uma base central que cruza vêÂ¡rios.</p></div>
     <div class="card"><h3>ê°Å¸âÂ­ Painel do Claude Code</h3><p>SessêÂµes, tokens, cache, custo estimado, ferramentas e servidores MCP que mais falham, skills mais usadas e a saêÂºde do coletor.</p></div>
@@ -344,7 +345,7 @@ DefiniêÂ§êÂµes: [saldo = total ê¢Ëâ pago; pago vazio = 0].
   <div class="wrap">
     <div class="pill">Claude Dashboards</div><div class="pill">Supabase</div><div class="pill">OpenTelemetry</div>
     <p style="margin-top:18px">CC Dashboard êÂ· kit de prompts e plano em portuguêÂªs êÂ·
-      <a href="https://github.com/linnoff88-dev/ccdashboard">linnoff88-dev/ccdashboard</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-ccdashboard">linnoff88-dev/ccdashboard</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

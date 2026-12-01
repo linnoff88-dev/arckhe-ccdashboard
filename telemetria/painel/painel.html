@@ -1,11 +1,12 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Telemetria de Agentes</title>
 <style>
-:root{--bg:#0b0d10;--card:#13161b;--line:#232830;--tx:#e7e9ee;--mut:#8b93a1;--amb:#E2A23B;--ok:#4ade80;--warn:#fbbf24;--err:#f87171;--sky:#38bdf8}
+:root{--bg:#0b0d10;--card:#13161b;--line:#232830;--tx:#e7e9ee;--mut:#8b93a1;--amb:#6C67BD;--ok:#4ade80;--warn:#AA85B1;--err:#f87171;--sky:#697B93}
 body.light{--bg:#f6f4ef;--card:#fff;--line:#e3ded3;--tx:#1d1f23;--mut:#666d78;--amb:#b45309}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 Inter,system-ui,sans-serif}
@@ -52,6 +53,34 @@ code{font-family:"JetBrains Mono",monospace;font-size:12px}
 .dia{font-size:13px;color:var(--mut);margin:14px 0 6px}
 .dia::first-letter{text-transform:uppercase}
 tr.perto td{background:rgba(226,162,59,.08)}
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body>

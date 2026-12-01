@@ -210,7 +210,7 @@ Ajuste feito: a porta 8765 jêÂ¡ era usada por outro serviêÂ§o local; o
 ## 10. Ligar e desligar
 
 ```bash
-cd ~/projetos/ccdashboard/telemetria
+cd ~/projetos/arckhe-ccdashboard/telemetria
 ./telemetria.sh status     # o que estêÂ¡ ligado
 ./telemetria.sh desligar   # tira hooks e OTEL_* do settings.json, para painel e manutenêÂ§êÂ£o (banco fica)
 ./telemetria.sh ligar      # pêÂµe tudo de volta (backup do settings.json a cada vez)

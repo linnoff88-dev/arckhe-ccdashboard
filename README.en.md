@@ -1,6 +1,6 @@
 # ðŸ“Š CC Dashboard â€” live dashboards in Claude
 
-[![CC Dashboard](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![CC Dashboard](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccdashboard/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -12,7 +12,7 @@ CC Dashboard is a kit for using Claude Dashboards, panels that save their querie
 
 ## ðŸ“– User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-ccdashboard/
 
 ## How it works
 
