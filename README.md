@@ -1,6 +1,6 @@
 # 📊 CC Dashboard — painéis ao vivo no Claude
 
-[![CC Dashboard](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccdashboard/guia/)
+[![CC Dashboard](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccdashboard/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -113,4 +113,4 @@ A **telemetria de agentes (Frente C)** já está implementada e testada no Linux
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ccdashboard)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ccdashboard/guia/index.html)
