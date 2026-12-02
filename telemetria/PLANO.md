@@ -103,7 +103,7 @@ texto de erro, e-mail, tokens/chaves.
 ### T3 ê¢â¬â Painel local
 - `telemetria/painel/servidor.py` (Python, sêÂ³ `http.server` + `sqlite3`) escutando **sêÂ³ em
   127.0.0.1**, serviêÂ§o `systemd --user` com `MemoryMax`.
-- PêÂ¡gina êÂºnica, padrêÂ£o ARCKHê (escuro/êÂ¢mbar), atualizaêÂ§êÂ£o a cada 5 s:
+- PêÂ¡gina êÂºnica, padrêÂ£o ARCKHÉ (escuro/êÂ¢mbar), atualizaêÂ§êÂ£o a cada 5 s:
 
 | Aba | Mostra |
 |---|---|
