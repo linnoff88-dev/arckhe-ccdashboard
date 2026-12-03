@@ -115,4 +115,4 @@ La **telemetrêÂ­a de agentes (Frente C)** ya estêÂ¡ implementada y pro
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
