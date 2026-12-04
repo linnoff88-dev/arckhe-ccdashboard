@@ -1,6 +1,6 @@
 # ðŸ“Š CC Dashboard â€” live dashboards in Claude
 
-[![CC Dashboard](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccdashboard/
+[![CC Dashboard](https://linnoff88-dev.github.io/arckhe-ccdashboard/guia/)](https://linnoff88-dev.github.io/arckhe-ccdashboard/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
