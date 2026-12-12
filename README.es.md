@@ -115,4 +115,4 @@ La **telemetría de agentes (Frente C)** ya está implementada y probada en Linu
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ccdashboard/arckhe-ai/)

@@ -13,39 +13,39 @@
     {
       "id": "vps2", "nome": "nano", "hostname": "nano", "ip": "37.27.39.74",
       "provedor": "Hetzner", "plano": "CX23 · 2 vCPU · 4 GB · 40 GB", "local": "Helsinki",
-      "dominios": ["vps2.ARCKHê AI", "cert.ARCKHê.pro", "salaconf.ARCKHê.pro"],
-      "roda": ["ARCKHêCERT (api :4000, web :4100) + Postgres 16 + Redis", "sala-multiplayer (:4600)", "videoprodutos (:3080)", "nanobot", "bench-studio-br (:5200)", "Caddy (80/443)"],
-      "chave": "id_ed25519 e id_ed25519_ARCKHê"
+      "dominios": ["vps2.ARCKHÉ AI", "cert.ARCKHÉ.pro", "salaconf.ARCKHÉ.pro"],
+      "roda": ["ARCKHÉCERT (api :4000, web :4100) + Postgres 16 + Redis", "sala-multiplayer (:4600)", "videoprodutos (:3080)", "nanobot", "bench-studio-br (:5200)", "Caddy (80/443)"],
+      "chave": "id_ed25519 e id_ed25519_ARCKHÉ"
     },
     {
       "id": "vps3", "nome": "ubuntu-4gb-Waldemar", "hostname": "ubuntu-4gb-Waldemar", "ip": "135.181.44.37",
       "provedor": "Hetzner", "plano": "CX23 · 2 vCPU · 4 GB · 40 GB", "local": "Helsinki",
-      "dominios": ["vps3.ARCKHê AI"],
+      "dominios": ["vps3.ARCKHÉ AI"],
       "roda": ["terminais-dashboard + terminais-public", "bench-studio-br (:5200, :5300)"],
-      "chave": "id_ed25519 e id_ed25519_ARCKHê"
+      "chave": "id_ed25519 e id_ed25519_ARCKHÉ"
     },
     {
       "id": "vps4", "nome": "mkt3", "hostname": "mkt3", "ip": "62.238.25.84",
       "provedor": "Hetzner", "plano": "CX23 · 2 vCPU · 4 GB · 40 GB", "local": "Helsinki",
       "dominios": [],
       "roda": ["master-dashboard do yt-pub-livesx (:8090)", "pasta timesmkt3 (parada)"],
-      "chave": "id_ed25519 e id_ed25519_ARCKHê (instaladas 16/10/2026)"
+      "chave": "id_ed25519 e id_ed25519_ARCKHÉ (instaladas 16/10/2026)"
     },
     {
       "id": "vps5", "nome": "Tiza", "hostname": "Tiza", "ip": "91.107.207.165",
       "provedor": "Hetzner", "plano": "CX23 · 2 vCPU · 4 GB · 40 GB", "local": "Falkenstein",
       "dominios": [],
-      "roda": ["ARCKHêdlp em Docker (app + Caddy 80/443)", "ARCKHêccbot (gateway Telegram)", "ARCKHêapoio (pm2)"],
-      "obs": "16/10/2026: removidos ARCKHêcabot, agent-zero, yt-pub e pastas antigas; disco 99% → 28%. Backup em ~/projetos/output/backup-tiza-2026-10-16/.",
+      "roda": ["ARCKHÉdlp em Docker (app + Caddy 80/443)", "ARCKHÉccbot (gateway Telegram)", "ARCKHÉapoio (pm2)"],
+      "obs": "16/10/2026: removidos ARCKHÉcabot, agent-zero, yt-pub e pastas antigas; disco 99% → 28%. Backup em ~/projetos/output/backup-tiza-2026-10-16/.",
       "chave": "id_ed25519 (padrão)"
     },
     {
       "id": "vps6", "nome": "srv1162715", "hostname": "srv1162715", "ip": "72.60.148.187",
       "provedor": "Hostinger", "plano": "KVM · 4 vCPU · 16 GB · 200 GB", "local": "—",
-      "dominios": ["n8n.ARCKHê.cloud"],
-      "roda": ["n8n 2.4.8 em Docker (32 workflows, 10 ativos: série nm85 de cobrança/labels ARCKHê.VIP)", "nginx + certbot (80/443)"],
+      "dominios": ["n8n.ARCKHÉ.cloud"],
+      "roda": ["n8n 2.4.8 em Docker (32 workflows, 10 ativos: série nm85 de cobrança/labels ARCKHÉ.VIP)", "nginx + certbot (80/443)"],
       "obs": "Backup do n8n em 16/10/2026: ~/projetos/output/backup-n8n-hostinger-2026-10-16/. ufw desligado.",
-      "chave": "id_ed25519 e id_ed25519_ARCKHê (instaladas 16/10/2026)"
+      "chave": "id_ed25519 e id_ed25519_ARCKHÉ (instaladas 16/10/2026)"
     }
   ]
 }

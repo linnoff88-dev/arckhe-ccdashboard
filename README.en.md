@@ -115,4 +115,4 @@ guia/                                  landing + guide page (PT, EN, ES)
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ccdashboard/arckhe-ai/)
